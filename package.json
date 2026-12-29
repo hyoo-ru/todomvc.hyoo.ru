@@ -1,6 +1,6 @@
 {
   "name": "hyoo_todomvc",
-  "version": "0.0.20261228172309",
+  "version": "0.0.20261229153106",
   "exports": {
     "node": {
       "import": "./node.mjs",
